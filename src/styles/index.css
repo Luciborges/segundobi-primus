@@ -1,0 +1,127 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font: inherit;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+:root {
+    --blue-deep: #0b2d48;
+    --blue-dark: #0f4c75;
+    --blue-primary: #0284c7;
+    --blue-hover: #0369a1;
+    --blue-sky: #38bdf8;
+    --blue-soft: #e0f2fe;
+
+    --green-dark: #065f46;
+    --green-primary: #0d9488;
+    --green-hover: #0f766e;
+    --green-leaf: #16a34a;
+    --green-mint: #2dd4bf;
+    --green-soft: #ccfbf1;
+
+    --bg-color: #ffffff;
+    --surface-tint: #f2f9f8;
+    --text-color: var(--blue-deep);
+    --second-text-color: #486581;
+    --light-text-color: #ffffff;
+    --light-gray: var(--surface-tint);
+    --primary-color: var(--blue-primary);
+    --secondary-color: var(--blue-soft);
+    --accent-color: var(--green-primary);
+
+    --gradient-hero: linear-gradient(135deg, #e0f2fe 0%, #f0fdfa 52%, #dcfce7 100%);
+    --gradient-brand: linear-gradient(135deg, #0284c7 0%, #0d9488 100%);
+    --gradient-ocean-forest: linear-gradient(135deg, #0f4c75 0%, #065f46 100%);
+
+    --ff-sans: "Montserrat", system-ui, sans-serif;
+    --fw-base: 400;
+    --fw-md: 500;
+    --fw-bold: 800;
+
+    --fs-sm: 0.875rem;
+    --fs-base: 1rem;
+    --fs-lg: 1.25rem;
+    --fs-xl: 1.75rem;
+    --fs-2xl: 2.25rem;
+
+    --py-sm: 0.875rem;
+    --py-base: 1rem;
+    --py-lg: 1.5rem;
+    --py-xl: 3rem;
+    --px-lg: 1.5rem;
+}
+
+html {
+    font-family: var(--ff-sans);
+    font-weight: var(--fw-base);
+    font-size: var(--fs-base);
+    line-height: 1.6;
+    color: var(--text-color);
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    overflow-x: hidden;
+}
+
+h1, h2, h3 {
+    line-height: 1.2;
+    color: var(--blue-deep);
+    font-weight: var(--fw-bold);
+    letter-spacing: -0.04em;
+}
+
+h1 {
+    font-size: var(--fs-2xl);
+}
+
+h2 {
+    font-size: var(--fs-xl);
+}
+
+h3 {
+    font-size: var(--fs-lg);
+}
+
+a {
+    text-decoration: none;
+    color: var(--second-text-color);
+    font-weight: var(--fw-bold);
+    font-size: var(--fs-sm);
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: var(--green-primary);
+}
+
+img {
+    max-width: 100%;
+    display: inline-block;
+}
+
+ul {
+    list-style: none;
+}
+
+@media (width >= 1280px) {
+    :root {
+        --fs-lg: 2rem;
+        --fs-xl: 2.625rem;
+        --fs-2xl: 4rem;
+
+        --py-sm: 1rem;
+        --py-base: 1.5rem;
+        --py-lg: 2.5rem;
+        --py-xl: 5rem;
+        --px-lg: 2rem;
+    }
+}
